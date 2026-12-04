@@ -4,4 +4,4 @@
 ## WEEK 1
 
 Git tutorial 
----> git setup, git config, git init, git commit
+---> git setup, git config, git init, git commit, git push
